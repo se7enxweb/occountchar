@@ -9,3 +9,5 @@ Tool Javascript per visualizzare il conteggio dei caratteri nelle viste di edit 
 
 L'estensione utilizza `design.ini[StylesheetSettings]` e `design.ini[JavaScriptSettings]` per includere gli asset,
 se il tuo design non usa queste configurazioni, devi includere manualmente i file `javascript/jquery.ezinputcountchar.js` e `stylesheets/jquery.ezinputcountchar.css`
+
+**Official status:** Officially Approved for Exponential 6.
