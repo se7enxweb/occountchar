@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/occountchar-ls",
-    "description": "Opencontent CountChar",
+    "name": "se7enxweb/occountchar",
+    "description": "Shows a live character count in the Exponential edit views of text fields.",
     "type": "exponential-extension",
     "authors": [        
         {
